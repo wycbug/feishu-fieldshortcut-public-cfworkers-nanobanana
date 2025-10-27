@@ -1,0 +1,8 @@
+node_modules/
+output/
+.DS_Store
+config.json
+FIELD_SHORTCUT_DEVELOPMENT_GUIDE.md
+README.md
+AGENTS.md
+fieldshortcut_develop_doc.md
